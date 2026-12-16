@@ -1,0 +1,25 @@
+{
+  "training_rows": 3184,
+  "test_rows": 797,
+  "random_state": 42,
+  "max_price": 300000,
+  "selected_model": "random_forest",
+  "selection_metric": "mae",
+  "models": {
+    "linear_regression": {
+      "r2": 0.7679994075327384,
+      "mae": 12344.490855471438,
+      "rmse": 18744.89260202285
+    },
+    "random_forest": {
+      "r2": 0.8601395612009697,
+      "mae": 7341.72122578354,
+      "rmse": 14554.116693995726
+    },
+    "xgboost": {
+      "r2": 0.8468076107173476,
+      "mae": 7684.965653365649,
+      "rmse": 15232.002572415066
+    }
+  }
+}
